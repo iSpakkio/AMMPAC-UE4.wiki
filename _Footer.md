@@ -1,1 +1,0 @@
-#[Next Step](https://github.com/IsoJumper/AMMPAC-UE4/wiki/2.-Creating-an-AMMPAC-Mesh)
